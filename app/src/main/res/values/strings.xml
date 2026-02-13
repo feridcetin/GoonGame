@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">GOON Zeka Oyunu</string>
+
+    <!-- Buton Metinleri -->
+    <string name="btn_ai_mode">🤖 AI ile Oyna</string>
+    <string name="btn_two_player">👥 İki Kişi Oyna</string>
+    <string name="btn_resume">Devam Et</string>
+    <string name="btn_restart">Yeniden Başla</string>
+    <string name="btn_menu">Ana Menü</string>
+
+    <!-- Oyun Metinleri -->
+    <string name="winner_purple">MOR KAZANDI!</string>
+    <string name="winner_teal">TEAL KAZANDI!</string>
+    <string name="you_win">TEBRİKLER! KAZANDINIZ</string>
+    <string name="you_lose">KAYBETTİNİZ</string>
+    <string name="paused">Duraklatıldı</string>
+
+    <!-- Skor -->
+    <string name="score_purple">MOR: %d</string>
+    <string name="score_teal">TEAL: %d</string>
+    <string name="banner_ad_unit_id">ca-app-pub-2120666198065087/8409915273</string>
+</resources>

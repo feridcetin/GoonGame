@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.GoonGame" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/goon_purple</item>
+        <item name="colorPrimaryVariant">@color/goon_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/goon_teal</item>
+        <item name="android:statusBarColor">@color/goon_space</item>
+        <item name="android:navigationBarColor">@color/goon_space</item>
+        <item name="android:windowBackground">@color/goon_space</item>
+    </style>
+
+    <style name="Theme.GoonGame.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
